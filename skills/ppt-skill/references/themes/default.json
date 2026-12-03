@@ -1,0 +1,42 @@
+{
+  "name": "Clarity Blue",
+  "colors": {
+    "primary": "17324D",
+    "secondary": "2E6FDB",
+    "accent": "0E8F83",
+    "background": "F4F7FB",
+    "surface": "FFFFFF",
+    "text": "172433",
+    "muted": "5D6B7C",
+    "line": "D8E1EB",
+    "soft_blue": "EAF1FC",
+    "soft_teal": "E7F5F2",
+    "positive": "0B735E",
+    "negative": "B93647",
+    "warning": "A86513",
+    "white": "FFFFFF",
+    "chart": ["2E6FDB", "0E8F83", "D88A1D", "7656C9", "B93647", "4C6F8A"]
+  },
+  "fonts": {
+    "heading": "Microsoft YaHei",
+    "body": "Microsoft YaHei",
+    "latin": "Microsoft YaHei"
+  },
+  "font_sizes": {
+    "cover_title": 34,
+    "title": 26,
+    "subtitle": 16,
+    "heading": 18,
+    "body": 16,
+    "small": 14,
+    "kpi_value": 30,
+    "number": 20
+  },
+  "layout": {
+    "margin_x": 0.68,
+    "margin_y": 0.48,
+    "content_top": 1.55,
+    "content_bottom": 6.82,
+    "card_gap": 0.24
+  }
+}
